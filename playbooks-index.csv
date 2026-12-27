@@ -1,0 +1,26 @@
+ID,Title,Platform,Typical Severity,Est. Time,File Path
+01,Disable SMBv1 (Server and Client),Windows,High,15-30 min,playbooks/windows/01-disable-smbv1.md
+02,Disable Legacy TLS 1.0/1.1 and SSL 2.0/3.0,Windows,Medium to High,30-60 min,playbooks/windows/02-disable-legacy-tls.md
+03,Enforce SMB Signing,Windows,Medium,20-40 min,playbooks/windows/03-enforce-smb-signing.md
+04,Disable LLMNR and NetBIOS Name Service (NBT-NS),Windows,Medium to High,20-40 min,playbooks/windows/04-disable-llmnr-nbtns.md
+05,Harden Remote Desktop (Require Network Level Authentication),Windows,High,20-30 min,playbooks/windows/05-harden-rdp-nla.md
+06,Disable NTLMv1 and LM Authentication,Windows,High,30-60 min,playbooks/windows/06-disable-ntlmv1.md
+07,Fix Unquoted Service Paths,Windows,Medium to High,10-20 min,playbooks/windows/07-fix-unquoted-service-paths.md
+08,Disable WPAD (Web Proxy Auto-Discovery),Windows,Medium,15-30 min,playbooks/windows/08-disable-wpad.md
+09,Enable Windows Defender Firewall for All Profiles,Windows,High,15-30 min,playbooks/windows/09-enable-windows-firewall-profiles.md
+10,Disable Unencrypted WinRM (HTTP / AllowUnencrypted),Windows,Medium to High,30-45 min,playbooks/windows/10-disable-winrm-http-unencrypted.md
+11,Remove Default and Shared Local Administrator Exposure,Windows,High,30-60 min,playbooks/windows/11-remove-default-local-admin-exposure.md
+12,Enforce LDAP Signing and Channel Binding on Domain Controllers,Windows Server (AD DS),High,1-2 hours,playbooks/windows/12-enforce-ldap-signing.md
+13,"Harden OpenSSH (Root Login, Weak Algorithms)",Linux,Medium to High,20-30 min,playbooks/linux/13-harden-openssh-ciphers-root-login.md
+14,Enable Automatic Security Updates,Linux,Medium,15-30 min,playbooks/linux/14-enable-unattended-security-updates.md
+15,Disable Unused Network Services,Linux,Medium,20-40 min,playbooks/linux/15-disable-unused-network-services.md
+16,Harden sudoers Permissions and Rules,Linux,High,20-40 min,playbooks/linux/16-harden-sudoers-permissions.md
+17,"Fix World-Writable Files, Directories, and Cron Jobs",Linux,Medium to High,30-60 min,playbooks/linux/17-fix-world-writable-files-and-cron.md
+18,Disable Legacy TLS on NGINX and Apache,Linux,Medium,20-30 min,playbooks/linux/18-disable-legacy-tls-nginx-apache.md
+19,Restrict Database Bind Addresses,Linux,High to Critical,20-40 min,playbooks/linux/19-restrict-database-bind-addresses.md
+20,Enable the Host Firewall (UFW or firewalld),Linux,Medium to High,20-40 min,playbooks/linux/20-enable-host-firewall-ufw-firewalld.md
+21,Replace SNMP v1/v2c with SNMPv3,"Network devices, printers, hosts",High,30-60 min,playbooks/network-and-services/21-replace-snmp-v1-v2c-with-v3.md
+22,Close Exposed Management Interfaces,Network devices and management interfaces,High to Critical,30-90 min,playbooks/network-and-services/22-close-exposed-management-interfaces.md
+23,Replace Self-Signed or Expired TLS Certificates,"Web, VPN, mail, and appliances",Medium,30-60 min,playbooks/network-and-services/23-replace-self-signed-or-expired-tls-certs.md
+24,Disable Telnet and FTP Clear-Text Administration,"Servers, network devices, NAS",High,20-45 min,playbooks/network-and-services/24-disable-telnet-ftp-cleartext-admin.md
+25,Fix Open DNS Recursion and NTP Amplification,DNS and NTP servers,Medium to High,30-60 min,playbooks/network-and-services/25-fix-open-dns-recursion-and-ntp-amplification.md
